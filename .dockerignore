@@ -1,0 +1,10 @@
+**
+!requirements*.txt
+!app/
+!app/**
+!benchmarks/
+!benchmarks/**
+!corpus/
+!corpus/**
+**/__pycache__
+*.pyc

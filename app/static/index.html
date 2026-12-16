@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kestrel · Knowledge workspace</title>
+    <link rel="icon" href="/static/logo.svg" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <aside id="sidebar">
+      <a href="#ask" class="brand"
+        ><img src="/static/logo.svg" alt="" />Kestrel</a
+      >
+      <nav aria-label="Workspace">
+        <a href="#ask" data-page="ask"><i data-icon="search"></i>Ask</a>
+        <a href="#documents" data-page="documents"
+          ><i data-icon="layers"></i>Documents<span id="count"></span
+        ></a>
+        <a href="#evaluation" data-page="evaluation"
+          ><i data-icon="chart"></i>Evaluation</a
+        >
+      </nav>
+      <section class="history">
+        <div class="label">
+          Recent questions<button
+            id="clearHistory"
+            title="Clear history"
+            hidden
+          >
+            Clear
+          </button>
+        </div>
+        <div id="recent"></div>
+      </section>
+      <div class="sidebottom">
+        <button id="about"><i data-icon="cpu"></i>System details</button>
+        <a href="/docs" target="_blank" rel="noopener"
+          ><i data-icon="code"></i>API reference<i data-icon="external"></i
+        ></a>
+        <div class="profile">
+          <div class="avatar"><i data-icon="box"></i></div>
+          <div>Engineering<span>Knowledge workspace</span></div>
+        </div>
+      </div>
+    </aside>
+    <div class="shell">
+      <header>
+        <div>
+          <i data-icon="panel"></i><span>Workspace</span
+          ><i data-icon="right"></i><b id="crumb">Ask</b>
+        </div>
+        <div class="status">
+          <span class="dot"></span><span id="status">Connecting…</span>
+        </div>
+      </header>
+      <main>
+        <section id="ask" hidden>
+          <div class="hero">
+            <div id="terrain" aria-hidden="true"></div>
+            <div class="wrap">
+              <div class="intro">
+                <div class="eyebrow">
+                  <i data-icon="spark"></i> Knowledge search
+                </div>
+                <h1>Ask Kestrel</h1>
+                <p>Find answers grounded in your team’s documents.</p>
+              </div>
+              <form id="queryBox">
+                <textarea
+                  id="question"
+                  rows="2"
+                  aria-label="Question"
+                  maxlength="600"
+                  required
+                  placeholder="Ask about a runbook, policy, or past incident…"
+                ></textarea>
+                <div class="toolbar">
+                  <label class="filter"
+                    ><i data-icon="folder"></i
+                    ><select aria-label="Collection" id="collection"></select
+                    ><i data-icon="down"></i
+                  ></label>
+                  <button type="button" class="filter" id="tune">
+                    <i data-icon="tune"></i
+                    ><span id="modeName">Hybrid + rerank</span>
+                  </button>
+                  <button class="primary" id="submit">
+                    Ask <i data-icon="arrow"></i>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="wrap" id="below">
+            <div id="suggestions">
+              <div class="heading">
+                <h2>Suggested questions</h2>
+                <button class="link" id="rotate">
+                  <i data-icon="shuffle"></i> Shuffle
+                </button>
+              </div>
+              <div id="prompts"></div>
+              <div class="footInfo" id="facts"></div>
+            </div>
+            <div id="results" aria-live="polite" hidden></div>
+          </div>
+        </section>
+        <section id="documents" class="wrap normal" hidden>
+          <div class="heading">
+            <h1>Documents</h1>
+            <button id="upload" class="primary">
+              <i data-icon="plus"></i>Add document
+            </button>
+          </div>
+          <p id="docSummary"></p>
+          <div class="controls">
+            <label
+              ><i data-icon="search"></i
+              ><input
+                type="search"
+                id="docSearch"
+                placeholder="Find a document…"
+                aria-label="Find a document"
+            /></label>
+            <select id="docFilter" aria-label="Filter collection"></select>
+          </div>
+          <div id="docList" class="box"></div>
+        </section>
+        <section id="evaluation" class="wrap normal" hidden>
+          <div class="heading">
+            <h1>Evaluation</h1>
+            <button id="run" class="primary">
+              <i data-icon="play"></i>Run benchmark
+            </button>
+          </div>
+          <p>Compare retrieval methods on the same labeled sample corpus.</p>
+          <div id="metrics" aria-live="polite"></div>
+        </section>
+      </main>
+    </div>
+    <dialog id="modal">
+      <div class="heading">
+        <h2 id="modalTitle"></h2>
+        <button id="close" aria-label="Close"><i data-icon="close"></i></button>
+      </div>
+      <div id="modalBody"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

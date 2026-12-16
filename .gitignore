@@ -1,0 +1,14 @@
+.venv/
+*.py[cod]
+__pycache__/
+*.egg-info/
+.env
+data/
+models/
+*.gguf
+*.onnx
+*.sqlite*
+.ruff_cache/
+.pytest_cache/
+.coverage
+.DS_Store

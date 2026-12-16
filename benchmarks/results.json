@@ -1,0 +1,2020 @@
+{
+  "created": "2026-12-16T01:52:00.480534+00:00",
+  "k": 5,
+  "documents": 18,
+  "passages": 54,
+  "questions": 24,
+  "negatives": 5,
+  "modes": {
+    "bm25": {
+      "recall": 0.91667,
+      "mrr": 0.78125,
+      "ndcg": 0.81689,
+      "p95_ms": 0.18,
+      "details": [
+        {
+          "question": "What should I do if a settlement file is missing?",
+          "ranked": [
+            "settlement-files:1",
+            "settlement-files:2",
+            "inc-248:1",
+            "settlement-files:0",
+            "inc-248:0"
+          ],
+          "relevant": [
+            "settlement-files:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "When do all four objects have to land in S3?",
+          "ranked": [
+            "settlement-files:1",
+            "settlement-files:0",
+            "edge-cache:1",
+            "retention:1",
+            "inc-267:1"
+          ],
+          "relevant": [
+            "settlement-files:0"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "What triggered the duplicate adjustments in April?",
+          "ranked": [
+            "inc-248:0",
+            "inc-248:1",
+            "inc-248:2",
+            "events:0",
+            "settlement-files:0"
+          ],
+          "relevant": [
+            "inc-248:1"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "How often should we send SEV-1 updates?",
+          "ranked": [
+            "severity:0",
+            "postmortems:0",
+            "severity:1",
+            "inc-267:2",
+            "inc-267:0"
+          ],
+          "relevant": [
+            "severity:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "When is a postmortem due?",
+          "ranked": [
+            "postmortems:1",
+            "postmortems:0"
+          ],
+          "relevant": [
+            "postmortems:0"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "How much user traffic does the first canary get?",
+          "ranked": [
+            "delivery:0",
+            "delivery:1",
+            "delivery:2",
+            "api-latency:1",
+            "queue:1"
+          ],
+          "relevant": [
+            "delivery:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What caused the checkout timeouts in INC-231?",
+          "ranked": [
+            "inc-231:1",
+            "inc-231:0",
+            "inc-231:2",
+            "inc-301:1",
+            "inc-267:1"
+          ],
+          "relevant": [
+            "inc-231:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the RPO and RTO for orders?",
+          "ranked": [
+            "backups:0",
+            "backups:2",
+            "inc-231:0",
+            "db-pool:2",
+            "severity:0"
+          ],
+          "relevant": [
+            "backups:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How do I safely replay failed messages from the DLQ?",
+          "ranked": [
+            "queue:1",
+            "inc-301:2",
+            "retention:0",
+            "queue:2",
+            "replication:2"
+          ],
+          "relevant": [
+            "queue:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How long do you keep database snapshots?",
+          "ranked": [
+            "backups:1",
+            "db-pool:0",
+            "rollback:2",
+            "backups:2",
+            "api-latency:1"
+          ],
+          "relevant": [
+            "backups:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What should I check when the connection pool runs out?",
+          "ranked": [
+            "db-pool:0",
+            "delivery:2",
+            "db-pool:2",
+            "db-pool:1",
+            "api-latency:1"
+          ],
+          "relevant": [
+            "db-pool:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How many times do Airflow ingestion tasks retry?",
+          "ranked": [
+            "airflow:0",
+            "queue:2",
+            "airflow:2",
+            "airflow:1",
+            "settlement-files:1"
+          ],
+          "relevant": [
+            "airflow:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "When should the on-call engineer be paged for a slow checkout?",
+          "ranked": [
+            "api-latency:0",
+            "inc-231:0",
+            "inc-231:1",
+            "inc-301:0",
+            "inc-231:2"
+          ],
+          "relevant": [
+            "api-latency:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How long do trace records stick around?",
+          "ranked": [
+            "db-pool:0",
+            "api-latency:2",
+            "inc-248:0",
+            "api-latency:1",
+            "severity:2"
+          ],
+          "relevant": [
+            "retention:1"
+          ],
+          "recall": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "question": "What caused the delay in sending order confirmations?",
+          "ranked": [
+            "inc-301:0",
+            "inc-301:1",
+            "events:2",
+            "inc-231:1",
+            "replication:1"
+          ],
+          "relevant": [
+            "inc-301:1"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "What if the read replica falls behind?",
+          "ranked": [
+            "replication:0",
+            "replication:1",
+            "replication:2",
+            "inc-231:2",
+            "db-pool:1"
+          ],
+          "relevant": [
+            "replication:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "Who approves a production rollback?",
+          "ranked": [
+            "rollback:0",
+            "delivery:1",
+            "rollback:1",
+            "backups:2",
+            "delivery:0"
+          ],
+          "relevant": [
+            "rollback:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What keeps a consumer from applying an event twice?",
+          "ranked": [
+            "events:0",
+            "queue:0",
+            "events:1",
+            "inc-248:1",
+            "events:2"
+          ],
+          "relevant": [
+            "events:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "The import finished but the dashboard still shows old numbers. What should I refresh?",
+          "ranked": [
+            "edge-cache:0",
+            "edge-cache:2",
+            "inc-267:0",
+            "edge-cache:1",
+            "inc-267:1"
+          ],
+          "relevant": [
+            "edge-cache:0",
+            "edge-cache:2"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "Why did the cache stay stale in INC-267?",
+          "ranked": [
+            "inc-267:1",
+            "edge-cache:1",
+            "edge-cache:2",
+            "edge-cache:0",
+            "inc-267:2"
+          ],
+          "relevant": [
+            "inc-267:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "Which incident involved late notifications and how many minutes did customers wait?",
+          "ranked": [
+            "inc-301:0",
+            "inc-267:0",
+            "db-pool:2",
+            "severity:0",
+            "inc-301:2"
+          ],
+          "relevant": [
+            "inc-301:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can I rerun old Airflow partitions without overwhelming workers?",
+          "ranked": [
+            "events:2",
+            "events:0",
+            "queue:0",
+            "api-latency:1",
+            "airflow:2"
+          ],
+          "relevant": [
+            "airflow:1"
+          ],
+          "recall": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "question": "How do we prevent duplicate settlement imports?",
+          "ranked": [
+            "inc-248:0",
+            "inc-248:2",
+            "events:0",
+            "settlement-files:2",
+            "inc-248:1"
+          ],
+          "relevant": [
+            "settlement-files:2",
+            "inc-248:2"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6509209298071326
+        },
+        {
+          "question": "Where do I start if more messages are arriving than the workers can process?",
+          "ranked": [
+            "api-latency:1",
+            "retention:0",
+            "queue:2",
+            "queue:0",
+            "airflow:2"
+          ],
+          "relevant": [
+            "queue:0"
+          ],
+          "recall": 1.0,
+          "mrr": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      ]
+    },
+    "dense": {
+      "recall": 0.95833,
+      "mrr": 0.82292,
+      "ndcg": 0.84926,
+      "p95_ms": 4.26,
+      "details": [
+        {
+          "question": "What should I do if a settlement file is missing?",
+          "ranked": [
+            "settlement-files:1",
+            "settlement-files:0",
+            "settlement-files:2",
+            "inc-248:2",
+            "inc-248:1"
+          ],
+          "relevant": [
+            "settlement-files:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "When do all four objects have to land in S3?",
+          "ranked": [
+            "settlement-files:0",
+            "settlement-files:1",
+            "events:1",
+            "airflow:0",
+            "events:2"
+          ],
+          "relevant": [
+            "settlement-files:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What triggered the duplicate adjustments in April?",
+          "ranked": [
+            "inc-248:0",
+            "inc-248:2",
+            "settlement-files:2",
+            "inc-248:1",
+            "events:0"
+          ],
+          "relevant": [
+            "inc-248:1"
+          ],
+          "recall": 1.0,
+          "mrr": 0.25,
+          "ndcg": 0.43067655807339306
+        },
+        {
+          "question": "How often should we send SEV-1 updates?",
+          "ranked": [
+            "severity:1",
+            "severity:0",
+            "postmortems:0",
+            "retention:1",
+            "retention:2"
+          ],
+          "relevant": [
+            "severity:0"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "When is a postmortem due?",
+          "ranked": [
+            "postmortems:1",
+            "postmortems:0",
+            "postmortems:2",
+            "severity:0",
+            "severity:2"
+          ],
+          "relevant": [
+            "postmortems:0"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "How much user traffic does the first canary get?",
+          "ranked": [
+            "delivery:0",
+            "api-latency:1",
+            "delivery:1",
+            "db-pool:1",
+            "replication:0"
+          ],
+          "relevant": [
+            "delivery:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What caused the checkout timeouts in INC-231?",
+          "ranked": [
+            "inc-231:0",
+            "inc-231:1",
+            "inc-231:2",
+            "inc-301:0",
+            "api-latency:2"
+          ],
+          "relevant": [
+            "inc-231:1"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "What are the RPO and RTO for orders?",
+          "ranked": [
+            "backups:0",
+            "backups:2",
+            "events:1",
+            "replication:1",
+            "queue:1"
+          ],
+          "relevant": [
+            "backups:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How do I safely replay failed messages from the DLQ?",
+          "ranked": [
+            "queue:1",
+            "queue:2",
+            "queue:0",
+            "inc-301:2",
+            "api-latency:2"
+          ],
+          "relevant": [
+            "queue:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How long do you keep database snapshots?",
+          "ranked": [
+            "backups:1",
+            "retention:1",
+            "retention:0",
+            "retention:2",
+            "backups:0"
+          ],
+          "relevant": [
+            "backups:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What should I check when the connection pool runs out?",
+          "ranked": [
+            "db-pool:0",
+            "db-pool:2",
+            "db-pool:1",
+            "inc-231:1",
+            "api-latency:1"
+          ],
+          "relevant": [
+            "db-pool:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How many times do Airflow ingestion tasks retry?",
+          "ranked": [
+            "airflow:0",
+            "airflow:1",
+            "airflow:2",
+            "retention:1",
+            "settlement-files:1"
+          ],
+          "relevant": [
+            "airflow:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "When should the on-call engineer be paged for a slow checkout?",
+          "ranked": [
+            "api-latency:0",
+            "api-latency:1",
+            "api-latency:2",
+            "inc-301:0",
+            "inc-231:0"
+          ],
+          "relevant": [
+            "api-latency:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How long do trace records stick around?",
+          "ranked": [
+            "retention:1",
+            "retention:0",
+            "retention:2",
+            "edge-cache:0",
+            "backups:1"
+          ],
+          "relevant": [
+            "retention:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What caused the delay in sending order confirmations?",
+          "ranked": [
+            "inc-301:0",
+            "inc-231:0",
+            "api-latency:2",
+            "api-latency:0",
+            "inc-267:0"
+          ],
+          "relevant": [
+            "inc-301:1"
+          ],
+          "recall": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "question": "What if the read replica falls behind?",
+          "ranked": [
+            "replication:1",
+            "replication:0",
+            "replication:2",
+            "inc-231:2",
+            "queue:1"
+          ],
+          "relevant": [
+            "replication:0"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "Who approves a production rollback?",
+          "ranked": [
+            "rollback:0",
+            "rollback:1",
+            "rollback:2",
+            "postmortems:2",
+            "delivery:1"
+          ],
+          "relevant": [
+            "rollback:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What keeps a consumer from applying an event twice?",
+          "ranked": [
+            "events:0",
+            "events:1",
+            "events:2",
+            "severity:1",
+            "queue:1"
+          ],
+          "relevant": [
+            "events:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "The import finished but the dashboard still shows old numbers. What should I refresh?",
+          "ranked": [
+            "edge-cache:0",
+            "inc-267:0",
+            "inc-267:2",
+            "edge-cache:2",
+            "inc-267:1"
+          ],
+          "relevant": [
+            "edge-cache:0",
+            "edge-cache:2"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.8772153153380493
+        },
+        {
+          "question": "Why did the cache stay stale in INC-267?",
+          "ranked": [
+            "edge-cache:1",
+            "inc-267:1",
+            "edge-cache:0",
+            "edge-cache:2",
+            "inc-231:1"
+          ],
+          "relevant": [
+            "inc-267:1"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "Which incident involved late notifications and how many minutes did customers wait?",
+          "ranked": [
+            "inc-301:0",
+            "api-latency:2",
+            "inc-231:0",
+            "severity:0",
+            "inc-301:1"
+          ],
+          "relevant": [
+            "inc-301:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can I rerun old Airflow partitions without overwhelming workers?",
+          "ranked": [
+            "airflow:1",
+            "airflow:0",
+            "airflow:2",
+            "settlement-files:1",
+            "queue:0"
+          ],
+          "relevant": [
+            "airflow:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How do we prevent duplicate settlement imports?",
+          "ranked": [
+            "inc-248:2",
+            "inc-248:1",
+            "settlement-files:2",
+            "inc-248:0",
+            "edge-cache:2"
+          ],
+          "relevant": [
+            "settlement-files:2",
+            "inc-248:2"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.9197207891481876
+        },
+        {
+          "question": "Where do I start if more messages are arriving than the workers can process?",
+          "ranked": [
+            "queue:0",
+            "queue:2",
+            "queue:1",
+            "api-latency:1",
+            "severity:1"
+          ],
+          "relevant": [
+            "queue:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      ]
+    },
+    "hybrid": {
+      "recall": 0.95833,
+      "mrr": 0.84722,
+      "ndcg": 0.86753,
+      "p95_ms": 3.99,
+      "details": [
+        {
+          "question": "What should I do if a settlement file is missing?",
+          "ranked": [
+            "settlement-files:1",
+            "settlement-files:2",
+            "settlement-files:0",
+            "inc-248:1",
+            "inc-248:2"
+          ],
+          "relevant": [
+            "settlement-files:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "When do all four objects have to land in S3?",
+          "ranked": [
+            "settlement-files:1",
+            "settlement-files:0",
+            "retention:1",
+            "inc-267:1",
+            "edge-cache:1"
+          ],
+          "relevant": [
+            "settlement-files:0"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "What triggered the duplicate adjustments in April?",
+          "ranked": [
+            "inc-248:0",
+            "inc-248:2",
+            "inc-248:1",
+            "settlement-files:2",
+            "events:0"
+          ],
+          "relevant": [
+            "inc-248:1"
+          ],
+          "recall": 1.0,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        {
+          "question": "How often should we send SEV-1 updates?",
+          "ranked": [
+            "severity:0",
+            "severity:1",
+            "postmortems:0",
+            "inc-267:0",
+            "inc-267:2"
+          ],
+          "relevant": [
+            "severity:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "When is a postmortem due?",
+          "ranked": [
+            "postmortems:1",
+            "postmortems:0",
+            "postmortems:2",
+            "severity:0",
+            "severity:2"
+          ],
+          "relevant": [
+            "postmortems:0"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "How much user traffic does the first canary get?",
+          "ranked": [
+            "delivery:0",
+            "delivery:1",
+            "api-latency:1",
+            "delivery:2",
+            "replication:0"
+          ],
+          "relevant": [
+            "delivery:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What caused the checkout timeouts in INC-231?",
+          "ranked": [
+            "inc-231:1",
+            "inc-231:0",
+            "inc-231:2",
+            "inc-301:1",
+            "inc-301:0"
+          ],
+          "relevant": [
+            "inc-231:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the RPO and RTO for orders?",
+          "ranked": [
+            "backups:0",
+            "backups:2",
+            "severity:0",
+            "queue:0",
+            "queue:1"
+          ],
+          "relevant": [
+            "backups:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How do I safely replay failed messages from the DLQ?",
+          "ranked": [
+            "queue:1",
+            "inc-301:2",
+            "queue:2",
+            "queue:0",
+            "inc-301:1"
+          ],
+          "relevant": [
+            "queue:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How long do you keep database snapshots?",
+          "ranked": [
+            "backups:1",
+            "rollback:2",
+            "backups:2",
+            "backups:0",
+            "replication:2"
+          ],
+          "relevant": [
+            "backups:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What should I check when the connection pool runs out?",
+          "ranked": [
+            "db-pool:0",
+            "db-pool:2",
+            "db-pool:1",
+            "api-latency:1",
+            "inc-231:1"
+          ],
+          "relevant": [
+            "db-pool:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How many times do Airflow ingestion tasks retry?",
+          "ranked": [
+            "airflow:0",
+            "airflow:1",
+            "airflow:2",
+            "settlement-files:1",
+            "queue:2"
+          ],
+          "relevant": [
+            "airflow:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "When should the on-call engineer be paged for a slow checkout?",
+          "ranked": [
+            "api-latency:0",
+            "inc-231:0",
+            "inc-301:0",
+            "api-latency:2",
+            "api-latency:1"
+          ],
+          "relevant": [
+            "api-latency:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How long do trace records stick around?",
+          "ranked": [
+            "inc-248:0",
+            "inc-248:2",
+            "api-latency:2",
+            "severity:2",
+            "inc-248:1"
+          ],
+          "relevant": [
+            "retention:1"
+          ],
+          "recall": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "question": "What caused the delay in sending order confirmations?",
+          "ranked": [
+            "inc-301:0",
+            "inc-301:1",
+            "inc-231:1",
+            "events:1",
+            "inc-301:2"
+          ],
+          "relevant": [
+            "inc-301:1"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "What if the read replica falls behind?",
+          "ranked": [
+            "replication:0",
+            "replication:1",
+            "replication:2",
+            "inc-231:2",
+            "rollback:0"
+          ],
+          "relevant": [
+            "replication:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "Who approves a production rollback?",
+          "ranked": [
+            "rollback:0",
+            "rollback:1",
+            "delivery:1",
+            "rollback:2",
+            "delivery:0"
+          ],
+          "relevant": [
+            "rollback:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What keeps a consumer from applying an event twice?",
+          "ranked": [
+            "events:0",
+            "events:1",
+            "events:2",
+            "queue:1",
+            "inc-248:1"
+          ],
+          "relevant": [
+            "events:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "The import finished but the dashboard still shows old numbers. What should I refresh?",
+          "ranked": [
+            "edge-cache:0",
+            "inc-267:0",
+            "edge-cache:2",
+            "inc-267:2",
+            "edge-cache:1"
+          ],
+          "relevant": [
+            "edge-cache:0",
+            "edge-cache:2"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.9197207891481876
+        },
+        {
+          "question": "Why did the cache stay stale in INC-267?",
+          "ranked": [
+            "inc-267:1",
+            "edge-cache:1",
+            "edge-cache:2",
+            "edge-cache:0",
+            "inc-267:2"
+          ],
+          "relevant": [
+            "inc-267:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "Which incident involved late notifications and how many minutes did customers wait?",
+          "ranked": [
+            "inc-301:0",
+            "severity:0",
+            "api-latency:2",
+            "inc-301:2",
+            "inc-267:0"
+          ],
+          "relevant": [
+            "inc-301:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can I rerun old Airflow partitions without overwhelming workers?",
+          "ranked": [
+            "airflow:1",
+            "queue:0",
+            "airflow:2",
+            "airflow:0",
+            "settlement-files:1"
+          ],
+          "relevant": [
+            "airflow:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How do we prevent duplicate settlement imports?",
+          "ranked": [
+            "inc-248:2",
+            "inc-248:0",
+            "inc-248:1",
+            "settlement-files:2",
+            "events:0"
+          ],
+          "relevant": [
+            "settlement-files:2",
+            "inc-248:2"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.8772153153380493
+        },
+        {
+          "question": "Where do I start if more messages are arriving than the workers can process?",
+          "ranked": [
+            "api-latency:1",
+            "queue:0",
+            "queue:2",
+            "api-latency:0",
+            "delivery:0"
+          ],
+          "relevant": [
+            "queue:0"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      ]
+    },
+    "reranked": {
+      "recall": 1.0,
+      "mrr": 0.91667,
+      "ndcg": 0.93775,
+      "p95_ms": 154.54,
+      "details": [
+        {
+          "question": "What should I do if a settlement file is missing?",
+          "ranked": [
+            "settlement-files:1",
+            "settlement-files:2",
+            "settlement-files:0",
+            "inc-248:1",
+            "inc-248:2"
+          ],
+          "relevant": [
+            "settlement-files:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "When do all four objects have to land in S3?",
+          "ranked": [
+            "settlement-files:0",
+            "settlement-files:1",
+            "airflow:0",
+            "severity:0",
+            "retention:1"
+          ],
+          "relevant": [
+            "settlement-files:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What triggered the duplicate adjustments in April?",
+          "ranked": [
+            "inc-248:0",
+            "inc-248:1",
+            "settlement-files:2",
+            "inc-248:2",
+            "events:0"
+          ],
+          "relevant": [
+            "inc-248:1"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "How often should we send SEV-1 updates?",
+          "ranked": [
+            "severity:0",
+            "severity:1",
+            "postmortems:0",
+            "backups:1",
+            "retention:2"
+          ],
+          "relevant": [
+            "severity:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "When is a postmortem due?",
+          "ranked": [
+            "postmortems:1",
+            "postmortems:0",
+            "postmortems:2",
+            "db-pool:2",
+            "severity:0"
+          ],
+          "relevant": [
+            "postmortems:0"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "How much user traffic does the first canary get?",
+          "ranked": [
+            "delivery:0",
+            "delivery:1",
+            "delivery:2",
+            "api-latency:0",
+            "replication:0"
+          ],
+          "relevant": [
+            "delivery:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What caused the checkout timeouts in INC-231?",
+          "ranked": [
+            "inc-231:1",
+            "inc-231:0",
+            "inc-231:2",
+            "inc-301:0",
+            "inc-248:1"
+          ],
+          "relevant": [
+            "inc-231:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What are the RPO and RTO for orders?",
+          "ranked": [
+            "backups:0",
+            "backups:2",
+            "api-latency:2",
+            "inc-231:0",
+            "severity:0"
+          ],
+          "relevant": [
+            "backups:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How do I safely replay failed messages from the DLQ?",
+          "ranked": [
+            "queue:1",
+            "inc-301:2",
+            "queue:2",
+            "queue:0",
+            "inc-301:1"
+          ],
+          "relevant": [
+            "queue:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How long do you keep database snapshots?",
+          "ranked": [
+            "backups:1",
+            "retention:0",
+            "replication:0",
+            "backups:0",
+            "retention:1"
+          ],
+          "relevant": [
+            "backups:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What should I check when the connection pool runs out?",
+          "ranked": [
+            "db-pool:0",
+            "api-latency:1",
+            "db-pool:2",
+            "db-pool:1",
+            "inc-231:1"
+          ],
+          "relevant": [
+            "db-pool:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How many times do Airflow ingestion tasks retry?",
+          "ranked": [
+            "airflow:0",
+            "airflow:1",
+            "airflow:2",
+            "settlement-files:1",
+            "retention:2"
+          ],
+          "relevant": [
+            "airflow:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "When should the on-call engineer be paged for a slow checkout?",
+          "ranked": [
+            "api-latency:0",
+            "inc-231:0",
+            "inc-301:0",
+            "inc-231:1",
+            "api-latency:1"
+          ],
+          "relevant": [
+            "api-latency:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How long do trace records stick around?",
+          "ranked": [
+            "retention:1",
+            "retention:0",
+            "api-latency:2",
+            "backups:1",
+            "api-latency:1"
+          ],
+          "relevant": [
+            "retention:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What caused the delay in sending order confirmations?",
+          "ranked": [
+            "inc-301:0",
+            "inc-301:1",
+            "replication:1",
+            "inc-301:2",
+            "inc-267:1"
+          ],
+          "relevant": [
+            "inc-301:1"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "question": "What if the read replica falls behind?",
+          "ranked": [
+            "replication:0",
+            "replication:2",
+            "replication:1",
+            "inc-231:2",
+            "db-pool:1"
+          ],
+          "relevant": [
+            "replication:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "Who approves a production rollback?",
+          "ranked": [
+            "rollback:0",
+            "rollback:2",
+            "delivery:1",
+            "delivery:0",
+            "rollback:1"
+          ],
+          "relevant": [
+            "rollback:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "What keeps a consumer from applying an event twice?",
+          "ranked": [
+            "events:0",
+            "events:1",
+            "queue:1",
+            "events:2",
+            "inc-248:1"
+          ],
+          "relevant": [
+            "events:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "The import finished but the dashboard still shows old numbers. What should I refresh?",
+          "ranked": [
+            "edge-cache:0",
+            "inc-267:0",
+            "edge-cache:2",
+            "inc-267:1",
+            "inc-267:2"
+          ],
+          "relevant": [
+            "edge-cache:0",
+            "edge-cache:2"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.9197207891481876
+        },
+        {
+          "question": "Why did the cache stay stale in INC-267?",
+          "ranked": [
+            "inc-267:1",
+            "edge-cache:2",
+            "edge-cache:1",
+            "edge-cache:0",
+            "inc-267:2"
+          ],
+          "relevant": [
+            "inc-267:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "Which incident involved late notifications and how many minutes did customers wait?",
+          "ranked": [
+            "inc-301:0",
+            "api-latency:2",
+            "inc-231:0",
+            "severity:0",
+            "severity:1"
+          ],
+          "relevant": [
+            "inc-301:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How can I rerun old Airflow partitions without overwhelming workers?",
+          "ranked": [
+            "airflow:1",
+            "airflow:2",
+            "airflow:0",
+            "settlement-files:1",
+            "queue:0"
+          ],
+          "relevant": [
+            "airflow:1"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "question": "How do we prevent duplicate settlement imports?",
+          "ranked": [
+            "inc-248:1",
+            "settlement-files:2",
+            "inc-248:2",
+            "events:0",
+            "inc-248:0"
+          ],
+          "relevant": [
+            "settlement-files:2",
+            "inc-248:2"
+          ],
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6934264036172708
+        },
+        {
+          "question": "Where do I start if more messages are arriving than the workers can process?",
+          "ranked": [
+            "queue:0",
+            "api-latency:1",
+            "queue:2",
+            "queue:1",
+            "airflow:2"
+          ],
+          "relevant": [
+            "queue:0"
+          ],
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      ]
+    }
+  },
+  "answers": {
+    "generator": "extractive",
+    "keyword_passes": 22,
+    "correct_abstentions": 5,
+    "mean_accepted_entailment": null,
+    "generated_claims": 0,
+    "verified_quotes": 32,
+    "total_quotes": 32,
+    "fallbacks": 0,
+    "details": [
+      {
+        "question": "What should I do if a settlement file is missing?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "resend",
+          "sensor"
+        ],
+        "answer": "When a settlement file is missing, compare the S3 prefix against the dated manifest and check the vendor delivery log. Ask Data Exchange to resend only the missing object. Once all four checksums match, clear the failed Airflow sensor and resume the original run. Never start a second settlement run for the same business date. The loader uses business date and object checksum as its idempotency key. Quarantine mismatched duplicates and notify the data platform lead.",
+        "quotes": [
+          true,
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "When do all four objects have to land in S3?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "11:00",
+          "eastern"
+        ],
+        "answer": "The settlement workflow expects four files in the S3 landing prefix by 11:00 a.m. Eastern every business day. The manifest lists accounts, transfers, adjustments and balances. An absent object triggers SET-104 after a ten-minute grace period.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "What triggered the duplicate adjustments in April?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "filename"
+        ],
+        "answer": "The April 4 settlement batch included 42 duplicate adjustments. Reconciliation caught the discrepancy before the ledger was published. INC-248 occurred because a vendor retransmission used a different filename for an identical adjustments file. The importer checked the filename alone, so the same data was loaded twice.",
+        "quotes": [
+          true,
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "How often should we send SEV-1 updates?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "15 minutes"
+        ],
+        "answer": "During a SEV-1 incident, the communications lead posts an initial update within 10 minutes and follow-up updates every 15 minutes until recovery. Include impact, current mitigation and the next update time.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "When is a postmortem due?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "three business days"
+        ],
+        "answer": "A postmortem must document customer impact, detection, a UTC timeline, contributing factors, recovery actions and lessons learned. Every follow-up needs an owner and due date. The service owner submits a blameless postmortem within three business days of resolving any SEV-1 or SEV-2 incident. The incident commander schedules the review.",
+        "quotes": [
+          true,
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "How much user traffic does the first canary get?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "5%"
+        ],
+        "answer": "A standard production canary starts with 5% of traffic for 10 minutes. If latency and errors remain within the release budget, progress to 25%, then 100%.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "What caused the checkout timeouts in INC-231?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "reporting job"
+        ],
+        "answer": "INC-231 was caused by a reporting job that held database connections open after cancellation. The exhausted pool caused checkout timeouts. Pausing the reporting job restored normal service. On March 8, checkout requests timed out for 18 minutes. The incident affected the orders API in the east region. No orders were lost.",
+        "quotes": [
+          true,
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "What are the RPO and RTO for orders?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "5 minutes",
+          "45 minutes"
+        ],
+        "answer": "The orders database has a recovery point objective of 5 minutes and a recovery time objective of 45 minutes. Restore exercises run quarterly in an isolated environment.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "How do I safely replay failed messages from the DLQ?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "25"
+        ],
+        "answer": "To replay a message from the dead letter queue, first fix the failing consumer and verify the message ID against the processed events table. Replay a single item, confirm its downstream effect, then release batches of 25.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "How long do you keep database snapshots?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "12 months"
+        ],
+        "answer": "Keep daily PostgreSQL backups for 35 days and monthly snapshots for 12 months. The database team verifies backup checksums every morning.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "What should I check when the connection pool runs out?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "transactions"
+        ],
+        "answer": "When a PostgreSQL connection pool is exhausted, compare active sessions to the configured pool limit. Inspect long transactions and waiting queries. Pause nonessential batch jobs before raising connection limits.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "How many times do Airflow ingestion tasks retry?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "three"
+        ],
+        "answer": "Standard ingestion tasks retry three times with an initial delay of two minutes and exponential backoff. Schema validation failures stop immediately and require review.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "When should the on-call engineer be paged for a slow checkout?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "800",
+          "200"
+        ],
+        "answer": "Page the API on-call engineer if checkout p95 latency exceeds 800 ms for five consecutive minutes and at least 200 requests were observed. Compare error rates and traffic with the same period yesterday.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "How long do trace records stick around?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "14 days"
+        ],
+        "answer": "Distributed traces are stored for 14 days. Capture all error traces and sample 5% of successful requests.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "What caused the delay in sending order confirmations?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "locale"
+        ],
+        "answer": "On June 3, order confirmations were delivered up to 14 minutes late. Checkout processing continued normally. A malformed locale value caused repeated retries on one queue partition. During INC-301, isolating the malformed event allowed the notification backlog to drain.",
+        "quotes": [
+          true,
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "What if the read replica falls behind?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "30 seconds"
+        ],
+        "answer": "Route dashboard reads to the primary database if replica lag exceeds 30 seconds. Return reporting traffic to the replica after lag stays below 5 seconds for two minutes. Compare replay timestamps across replicas and monitor write-ahead log volume. Capture the lag graph when escalating to Database Operations.",
+        "quotes": [
+          true,
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "Who approves a production rollback?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "incident commander"
+        ],
+        "answer": "Roll back a release if the new version doubles the baseline error rate for five minutes and the previous image remains schema-compatible. The incident commander authorizes a production rollback. A destructive database migration blocks an application-only rollback. Ask the database owner to approve a forward fix and record the compatibility decision.",
+        "quotes": [
+          true,
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "What keeps a consumer from applying an event twice?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "event id"
+        ],
+        "answer": "Consumers prevent duplicate events by storing the event ID in the same transaction as the business change. A repeated event ID is acknowledged without applying the change again.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "The import finished but the dashboard still shows old numbers. What should I refresh?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "origin"
+        ],
+        "answer": "If a dashboard shows stale data after a successful import, compare the origin timestamp with the cached response. Purge only the changed dashboard URLs and their county index pages. Recheck the response age after the purge. On May 16, updated county dashboards appeared 27 minutes late. The import had committed on time and the origin returned current results.",
+        "quotes": [
+          true,
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "Why did the cache stay stale in INC-267?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "empty url list"
+        ],
+        "answer": "A renamed event field left the cache invalidation worker with an empty URL list. This caused the stale dashboard incident INC-267. Replaying the corrected events refreshed all affected pages.",
+        "quotes": [
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "Which incident involved late notifications and how many minutes did customers wait?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "14 minutes"
+        ],
+        "answer": "On June 3, order confirmations were delivered up to 14 minutes late. Checkout processing continued normally. After recovery, verify that connection wait time remains under 50 ms for ten minutes. Include the oldest open transaction age in the handoff.",
+        "quotes": [
+          true,
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "How can I rerun old Airflow partitions without overwhelming workers?",
+        "answerable": true,
+        "passed": false,
+        "expected": [
+          "two runs"
+        ],
+        "answer": "",
+        "quotes": [],
+        "generator": "abstained",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "How do we prevent duplicate settlement imports?",
+        "answerable": true,
+        "passed": true,
+        "expected": [
+          "checksum"
+        ],
+        "answer": "INC-248 occurred because a vendor retransmission used a different filename for an identical adjustments file. The importer checked the filename alone, so the same data was loaded twice. Never start a second settlement run for the same business date. The loader uses business date and object checksum as its idempotency key. Quarantine mismatched duplicates and notify the data platform lead.",
+        "quotes": [
+          true,
+          true
+        ],
+        "generator": "extractive",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "Where do I start if more messages are arriving than the workers can process?",
+        "answerable": true,
+        "passed": false,
+        "expected": [
+          "consumer rate"
+        ],
+        "answer": "",
+        "quotes": [],
+        "generator": "abstained",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "What is the annual vacation allowance?",
+        "answerable": false,
+        "passed": true,
+        "expected": [],
+        "answer": "",
+        "quotes": [],
+        "generator": "abstained",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "Who was the incident commander on March 8?",
+        "answerable": false,
+        "passed": true,
+        "expected": [],
+        "answer": "",
+        "quotes": [],
+        "generator": "abstained",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "What is the price of a business class ticket?",
+        "answerable": false,
+        "passed": true,
+        "expected": [],
+        "answer": "",
+        "quotes": [],
+        "generator": "abstained",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "What was the root cause of INC-999?",
+        "answerable": false,
+        "passed": true,
+        "expected": [],
+        "answer": "",
+        "quotes": [],
+        "generator": "abstained",
+        "usage": {},
+        "entailment": []
+      },
+      {
+        "question": "Where is our London office located?",
+        "answerable": false,
+        "passed": true,
+        "expected": [],
+        "answer": "",
+        "quotes": [],
+        "generator": "abstained",
+        "usage": {},
+        "entailment": []
+      }
+    ]
+  }
+}
